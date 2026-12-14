@@ -1,0 +1,15 @@
+/target/
+/.m2/
+/.settings/
+/.classpath
+/.project
+selenium-test/target/
+selenium-test/.m2/
+selenium-test/.settings/
+selenium-test/.classpath
+selenium-test/.project
+webScrapper/target/
+webScrapper/.m2/
+webScrapper/.settings/
+webScrapper/.classpath
+webScrapper/.project
