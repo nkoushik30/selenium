@@ -10,7 +10,7 @@ selenium/
 │   ├── pom.xml
 │   └── src/main/java/example_selinium/example/AppTest.java
 └── webScrapper/
-    ├── README.md                     # Setup and HashMap scraping instructions
+    ├── README.md                     # Setup and HashMap explanation scraping instructions from GFG
     ├── pom.xml
     └── src/main/java/example_selinium/webscrapper/HashMapScraper.java
 ```
